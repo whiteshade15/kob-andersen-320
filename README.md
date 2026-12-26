@@ -57,3 +57,7 @@ Expected: E/N = -7.5172322902, largest force about 3e-10, largest stress about 1
 3. M. Amsler and S. Goedecker, "Crystal structure prediction using the minima hopping method", J. Chem. Phys. 133, 224104 (2010). https://arxiv.org/abs/1007.2003
 4. T. F. Middleton, J. Hernández-Rojas, P. N. Mortenson and D. J. Wales, "Crystals of binary Lennard-Jones solids", Phys. Rev. B 64, 184201 (2001).
 5. Cambridge Cluster Database, BLJ320: https://www-wales.ch.cam.ac.uk/~wales/CCD/NEW_BINARY_LJ_MINIMA/BLJ_320_prim.ascii
+
+## License
+
+[Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Full text in `LICENSE`. Credit: Cyrus White (whiteshade15).
